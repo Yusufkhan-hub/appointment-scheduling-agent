@@ -1,0 +1,46 @@
+{
+  "clinic_name": "A2Z Medical Clinic",
+  "address": "123 Health Street, Delhi Medical District, India, State 110095",
+  "phone": "(+91) 123-123-4567",
+  "website": "https://www.a2zclinic.com",
+
+  "clinic_details": {
+    "location_and_directions": "The clinic is located at 123 Health Street, Delhi Medical District, India, State 110095. We are on the corner of Health Street and Wellness Avenue. Detailed directions and public transit information are available on our website under Contact > Location.",
+    "landmark": "Opposite City Hospital.",
+    "parking_information": "Free patient parking is available in the clinic lot directly in front of the building and in the adjacent garage (levels 2–4 reserved for patients). Limited street parking is also available.",
+    
+    "hours_of_operation": {
+      "monday_to_friday": "8:00 AM – 6:00 PM",
+      "saturday": "8:00 AM – 12:00 PM (urgent care and lab services only)",
+      "sunday_and_holidays": "Closed",
+      "phone_support_weekdays": "Phone lines open from 7:30 AM"
+    }
+  },
+
+  "insurance_and_billing": {
+    "accepted_insurance_providers": "Tata Health Care, Navi Bupa, Bajaj Health Care, HDFC Health Care and most major plans. Complete up-to-date list available on our website. Self-pay rates available.",
+    
+    "payment_methods": "Cash, all major credit/debit cards (Visa, MasterCard, American Express, Rupay),  UPI APPS(PAYTM, GOOGLE PAY, PhonePe)",
+    
+    "billing_policies": "We bill your insurance directly. You are responsible for co-pays, deductibles, and non-covered services. Statements are sent approximately 30–45 days after your visit if a balance remains. Flexible payment plans are available upon request."
+  },
+
+  "visit_preparation": {
+    "required_documents": [
+      "Valid photo ID",
+      "Insurance card(s)",
+      "List of current medications (or medication bottles)",
+      "Relevant medical records or referral (if applicable)"
+    ],
+    "first_visit_procedures": "New patients should arrive 20 minutes early (or complete forms online in advance). First visits typically last 45–60 minutes and include a full medical history review, vital signs, and consultation with your provider.",
+    "what_to_bring": "Photo ID, insurance card, medication list, any medical records, completed forms, co-payment, and comfortable clothing if a physical exam is expected."
+  },
+
+  "policies": {
+    "cancellation_policy": "Appointments must be cancelled or rescheduled with at least 24 hours notice. Cancellations with less than 24 hours notice or no-shows may occur a 500 INR fee (not billable to insurance).",
+    
+    "late_arrival_policy": "Patients arriving more than 15 minutes late may be asked to reschedule or be seen on a walk-in basis, depending on provider availability. Please call if you are running late.",
+    
+    "covid_19_protocols": "As of 2025, masks are optional for everyone. Masks are required only if you have respiratory symptoms (provided free of charge). We maintain enhanced cleaning and medical-grade air filtration. Temperature screening and vaccination proof are no longer required. Please stay home and call us if you have fever, cough, or known COVID-19 exposure."
+  }
+}
